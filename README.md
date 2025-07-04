@@ -2,9 +2,15 @@
 
 ![github-header-image](https://github.com/user-attachments/assets/824c8308-5f63-4765-b7b2-99dedcc1a3e9)
 
-My name is Huy Huynh and I'm currently seeking entry-level software development internships. I'm especially interested in all things computer vision and machine learning.
+My name is Huy, and I'm seeking entry-level internships in software development, applied science, and research engineering. I'm especially interested in machine/deep learning and their applications in real-world systems.
 
-I'm a sophomore at the University of Washington majoring in computer science and engineering. Even though I've only completed a year at university, I've found a passion for machine learning and computer vision. I plan to pursue opportunities that expand on my curiosities and help me build the skills required to work on awesome projects involving neural networks and deep learning.
+I’m a rising junior studying Computer Science and Engineering at the University of Washington. Over the past year, I’ve developed a strong foundation in software engineering and deepened my curiosity for machine learning and computer vision. I’ve worked on projects involving neural networks, computer vision pipelines, and explainability techniques, and I’m eager to contribute to teams working at the intersection of AI research and engineering.
+
+I’m looking for opportunities that will help me continue exploring these domains, grow as a researcher and engineer, and make a meaningful impact through intelligent systems.
+
+## Projects 🔨
+* 🧫 **VisTumor**: This project is a deep learning pipeline for cancer decection in histopathology images, with model interpretability using Grad-CAM++ and saliency mapping.
+* ♟️ **Java Chess Engine**: This project is a fully functioning chess engine implemented in Java. The engine uses a Mini-Max/Alpha-Beta pruning algorithm to evaluate board states and determine the best move for each player.
 
 ## What I'm Currently Learning 🌱
 * CSE 446 Machine Learning
@@ -12,8 +18,6 @@ I'm a sophomore at the University of Washington majoring in computer science and
 * CSE 455 Computer Vision
 * CSE 493 Deep Learning
 
-## Projects 🔨
-* ♟️Java Chess Engine: This project is a fully functioning chess engine implemented in Java. The engine uses a Mini-Max/Alpha-Beta pruning algorithm to evaluate board states and determine the best move for each player.
 ##
 
 <a href="https://linkedin.com/in/huy-huynh-5b2362231" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="huyhuynh" height="30" width="40" /></a>
