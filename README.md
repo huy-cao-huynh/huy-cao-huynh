@@ -9,7 +9,7 @@ I’m a rising junior studying Computer Science and Engineering at the Universit
 I’m looking for opportunities that will help me continue exploring these domains, grow as a researcher and engineer, and make a meaningful impact through intelligent systems.
 
 ## Projects 🔨
-* 🧫 **VisTumor**: This project is a deep learning pipeline for cancer decection in histopathology images, with model interpretability using Grad-CAM++ and saliency mapping.
+* 🧫 **VisTumor**: This project is a deep learning pipeline for cancer detection in histopathology images, with model interpretability using Grad-CAM++ and saliency mapping.
 * ♟️ **Java Chess Engine**: This project is a fully functioning chess engine implemented in Java. The engine uses a Mini-Max/Alpha-Beta pruning algorithm to evaluate board states and determine the best move for each player.
 
 ## What I'm Currently Learning 🌱
