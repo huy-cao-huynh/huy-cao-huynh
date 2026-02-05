@@ -1,23 +1,23 @@
 # Hi, I'm Huy 👋🏽👨🏾‍💻
 
-![github-header-image](https://github.com/user-attachments/assets/824c8308-5f63-4765-b7b2-99dedcc1a3e9)
+Nice to meet you! I'm an undergraduate Computer Science student at the University of Washington, passionate about machine/deep learning and AI applications in real-world systems.
 
-My name is Huy, and I'm seeking entry-level internships in software development, applied science, and research engineering. I'm especially interested in machine/deep learning and their applications in real-world systems.
+I'm currently an undergraduate researcher at the **[GRAIL Lab](https://grail.cs.washington.edu/)** under the mentorship of PhD Jingwei Ma, and advised by Prof. Steve Seitz, Prof. Ira Kemelmacher-Shlizerman, and Prof. Brian Curless, where I'm working on reference based super-resolution tasks. I'm also an undergraduate researcher at the **[UW Systems Lab](https://syslab.cs.washington.edu/)** under the mentorship of PhD Tapan Chugh, and advised by Arvind Krishnamurthy, where I'm working on debugging Web Agent Gateway System (WAGS) failures.
 
-I’m a rising junior studying Computer Science and Engineering at the University of Washington. Over the past year, I’ve developed a strong foundation in software engineering and deepened my curiosity for machine learning and computer vision. I’ve worked on projects involving neural networks, computer vision pipelines, and explainability techniques, and I’m eager to contribute to teams working at the intersection of AI research and engineering.
+I'm seeking opportunities to apply my technical skills to impactful work that helps people, whether in health, accessibility, or tools that improve everyday life. I'm particularly motivated by projects that bridge research with product.
 
-I’m looking for opportunities that will help me continue exploring these domains, grow as a researcher and engineer, and make a meaningful impact through intelligent systems.
+## 🔨 Projects
+* 🗣️ **[LoRA-TTS](https://github.com/huy-cao-huynh/Lora-TTS-Efficient-Dialect-Adaptation)**: This project is a text-to-speech pipeline fine-tuned for Taiwanese-Mandarin accents.
+* 🔬 **[UltraZoom](https://ultra-zoom.github.io/)**: This research project uses multidiffusion transformer models for super-resolution text-to-image tasks, such as increasing photo resolution.
+* 🧫 **[VisTumor](https://github.com/huy-cao-huynh/VisTumor)**: This project is a deep learning pipeline for cancer detection in histopathology images, with model interpretability using Grad-CAM++ and saliency mapping.
+* ♟️ **[Java Chess Engine](https://github.com/huy-cao-huynh/MockFish)**: This project is a fully functioning chess engine implemented in Java. The engine uses a Mini-Max/Alpha-Beta pruning algorithm to evaluate board states and determine the best move for each player.
 
-## Projects 🔨
-* 🧫 **VisTumor**: This project is a deep learning pipeline for cancer detection in histopathology images, with model interpretability using Grad-CAM++ and saliency mapping.
-* ♟️ **Java Chess Engine**: This project is a fully functioning chess engine implemented in Java. The engine uses a Mini-Max/Alpha-Beta pruning algorithm to evaluate board states and determine the best move for each player.
 
-## What I'm Currently Learning 🌱
-* CSE 446 Machine Learning
-* CSE 442 Data Visualization
-* CSE 455 Computer Vision
-* CSE 493 Deep Learning
-
+## Areas of Expertise 🌱
+* Deep Learning
+* Computer Vision
+* Image Reconstruction
+* Image Generation/Synthesis
 ##
 
 <a href="https://linkedin.com/in/huy-huynh-5b2362231" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="huyhuynh" height="30" width="40" /></a>
