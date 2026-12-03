@@ -1,24 +1,14 @@
 # Hi, I'm Huy 👋🏽👨🏾‍💻
 
-Nice to meet you! I'm an undergraduate Computer Science student at the University of Washington, passionate about machine/deep learning and AI applications in real-world systems.
+Nice to meet you! I'm a Master's student studying Computer Science at the University of Washington, passionate about machine/deep learning and AI applications in real-world systems.
 
-I'm currently an undergraduate researcher at the **[GRAIL Lab](https://grail.cs.washington.edu/)** under the mentorship of PhD Jingwei Ma, and advised by Prof. Steve Seitz, Prof. Ira Kemelmacher-Shlizerman, and Prof. Brian Curless, where I'm working on reference based super-resolution tasks. I'm also an undergraduate researcher at the **[UW Systems Lab](https://syslab.cs.washington.edu/)** under the mentorship of PhD Tapan Chugh, and advised by Arvind Krishnamurthy, where I'm working on debugging Web Agent Gateway System (WAGS) failures.
+I'm a 1st year masters student at the University of Washington, where I previously completed my bachelors degree in Computer Science. My research interests focus on training large language models to become better reasoners, overcoming context limitations and intelligently integrating external knowledge. This interest spans retrieval-augmented generation and agentic tool use as mechanisms to mitigate context window degradation and catastrophic forgetting, united by the question of what models can learn to do versus what they simply know.
 
-I'm seeking opportunities to apply my technical skills to impactful work that helps people, whether in health, accessibility, or tools that improve everyday life. I'm particularly motivated by projects that bridge research with product.
+## Research
 
-## 🔨 Projects
-* 🗣️ **[LoRA-TTS](https://github.com/huy-cao-huynh/Lora-TTS-Efficient-Dialect-Adaptation)**: This project is a text-to-speech pipeline fine-tuned for Taiwanese-Mandarin accents.
-* 🔬 **[UltraZoom](https://ultra-zoom.github.io/)**: This research project uses multidiffusion transformer models for super-resolution text-to-image tasks, such as increasing photo resolution.
-* 🧫 **[VisTumor](https://github.com/huy-cao-huynh/VisTumor)**: This project is a deep learning pipeline for cancer detection in histopathology images, with model interpretability using Grad-CAM++ and saliency mapping.
-* ♟️ **[Java Chess Engine](https://github.com/huy-cao-huynh/MockFish)**: This project is a fully functioning chess engine implemented in Java. The engine uses a Mini-Max/Alpha-Beta pruning algorithm to evaluate board states and determine the best move for each player.
+I'm currently a researcher at the [UW Systems Lab](https://syslab.cs.washington.edu/) working with [Tapan Chugh](https://chughtapan.github.io/) and Prof. [Arvind Krishnamurthy](https://sites.google.com/cs.washington.edu/arvind). My work explores defining and identifying web agent system failures via LLM-as-a-judge.
 
-
-## Areas of Expertise 🌱
-* Deep Learning
-* Computer Vision
-* Image Reconstruction
-* Image Generation/Synthesis
-##
+Previously, I was a researcher at the [UW Graphics and Imaging Laboratory](https://grail.cs.washington.edu/) working with [Jingwei Ma](https://jingweim.github.io/), Prof. [Steve Seitz](https://www.smseitz.com/), Prof. [Ira Kemelmacher-Shlizerman](https://www.irakemelmacher.com/), and Prof. [Brian Curless](https://homes.cs.washington.edu/~curless/). My work focused on reference-based super-resolution tasks, leveraging generative models.
 
 <a href="https://linkedin.com/in/huy-huynh-5b2362231" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="huyhuynh" height="30" width="40" /></a>
 
